@@ -16,7 +16,8 @@ import os
 # characters per the gate.
 JOKE = (
     "I finally changed the Wi-Fi password from 'password' to "
-    "'password1' \u2014 the hackers sent a thank-you card."
+    "'password1' \u2014 the hackers sent a thank-you card and a "
+    "fruit basket."
 )
 
 
